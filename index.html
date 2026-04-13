@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rana Car Rental | Affordable Car Rentals in Housefed</title>
+  <meta name="description" content="Rana Car Rental in Housefed provides reliable and affordable self-drive or rental car options for local and outstation travel. Book clean, comfortable cars at ₹2000/day." />
+  <meta name="keywords" content="car rental Housefed, self drive car Housefed, rent a car, Rana Car Rental, affordable car hire" />
+  <meta name="author" content="Rana Car Rental" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="nav-logo-icon"><i data-lucide="car"></i></span>
+        Rana Car Rental
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#cars">Cars</a>
+        <a href="#why">Why Us</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a href="tel:+919876543210" class="btn btn-sm btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;">
+          <i data-lucide="phone" style="width:16px;height:16px;"></i> Call Now
+        </a>
+        <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20car" target="_blank" class="btn btn-sm btn-whatsapp">
+          <i data-lucide="message-circle" style="width:16px;height:16px;"></i> WhatsApp
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#cars" onclick="closeMobileNav()">Cars</a>
+    <a href="#why" onclick="closeMobileNav()">Why Us</a>
+    <a href="#about" onclick="closeMobileNav()">About</a>
+    <a href="#testimonials" onclick="closeMobileNav()">Reviews</a>
+    <a href="#booking" onclick="closeMobileNav()">Book</a>
+    <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    <div class="mobile-nav-btns">
+      <a href="tel:+919876543210" class="btn btn-primary" onclick="closeMobileNav()">
+        <i data-lucide="phone" style="width:18px;height:18px;"></i> Call Now
+      </a>
+      <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20car" target="_blank" class="btn btn-whatsapp" onclick="closeMobileNav()">
+        <i data-lucide="message-circle" style="width:18px;height:18px;"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero-banner.png" alt="Rana Car Rental Hero" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          Trusted Car Rental in Housefed
+        </div>
+        <h1>Affordable <span class="highlight">Car Rentals</span> in Housefed</h1>
+        <p class="hero-sub">Book clean, comfortable, and reliable cars for local travel, family trips, business rides, and outstation travel. Transparent pricing, no hidden charges.</p>
+        <div class="hero-btns">
+          <a href="#booking" class="btn btn-primary btn-lg">
+            <i data-lucide="calendar-check" style="width:20px;height:20px;"></i> Book Now
+          </a>
+          <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20car" target="_blank" class="btn btn-whatsapp btn-lg">
+            <i data-lucide="message-circle" style="width:20px;height:20px;"></i> WhatsApp Us
+          </a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item">
+            <span class="trust-icon"><i data-lucide="clock" style="width:16px;height:16px;"></i></span>
+            24 Hour Rental
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon"><i data-lucide="sparkles" style="width:16px;height:16px;"></i></span>
+            Clean Cars
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon"><i data-lucide="check-circle" style="width:16px;height:16px;"></i></span>
+            Easy Booking
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon"><i data-lucide="map-pin" style="width:16px;height:16px;"></i></span>
+            Local Service
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon"><i data-lucide="headphones" style="width:16px;height:16px;"></i></span>
+            Fast Support
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">7+</div>
+            <div class="stat-label">Cars Available</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">4.8★</div>
+            <div class="stat-label">Customer Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CARS SECTION ============ -->
+  <section class="section cars-section" id="cars">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i data-lucide="car" style="width:14px;height:14px;"></i> Our Fleet</span>
+        <h2 class="section-title">Available Cars for Rent</h2>
+        <p class="section-subtitle">Choose from our well-maintained fleet of cars. All vehicles are regularly serviced, cleaned, and ready for your journey.</p>
+      </div>
+      <div class="cars-grid" id="carsGrid">
+        <!-- Cars injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="section why-section" id="why">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i data-lucide="award" style="width:14px;height:14px;"></i> Why Choose Us</span>
+        <h2 class="section-title">Why Customers Trust Rana Car Rental</h2>
+        <p class="section-subtitle">We're committed to making your travel experience smooth, affordable, and reliable every single time.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal reveal-delay-1">
+          <div class="why-card-icon"><i data-lucide="indian-rupee"></i></div>
+          <h3>Affordable Pricing</h3>
+          <p>Transparent rates with no hidden charges. Get the best value for your travel budget in Housefed and beyond.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-2">
+          <div class="why-card-icon"><i data-lucide="wrench"></i></div>
+          <h3>Well-Maintained Cars</h3>
+          <p>Every car in our fleet is regularly serviced, sanitized, and inspected for a safe and comfortable ride.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-3">
+          <div class="why-card-icon"><i data-lucide="mouse-pointer-click"></i></div>
+          <h3>Easy Booking Process</h3>
+          <p>Book your car in minutes via phone call or WhatsApp. No complicated forms or long waiting times.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-4">
+          <div class="why-card-icon"><i data-lucide="smile"></i></div>
+          <h3>Friendly Support</h3>
+          <p>Our team is always ready to help you with your queries, route suggestions, and last-minute changes.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-5">
+          <div class="why-card-icon"><i data-lucide="shield-check"></i></div>
+          <h3>Local Trusted Service</h3>
+          <p>We are a trusted name in Housefed with hundreds of satisfied customers who rely on our service.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-6">
+          <div class="why-card-icon"><i data-lucide="list-checks"></i></div>
+          <h3>Wide Car Selection</h3>
+          <p>From compact hatchbacks to rugged SUVs — we have the right car for every trip and every budget.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-wrapper">
+        <div class="about-content reveal">
+          <span class="section-badge"><i data-lucide="info" style="width:14px;height:14px;"></i> About Us</span>
+          <h2>Your Reliable Car Rental Partner in Housefed</h2>
+          <p>Rana Car Rental in Housefed provides reliable and affordable self-drive or rental car options for local and outstation travel. We focus on customer comfort, clear pricing, and easy booking.</p>
+          <p>Whether you need a car for a family trip, a business meeting, a wedding, or a weekend getaway — we've got you covered with our clean, comfortable, and well-maintained fleet.</p>
+          <div class="about-highlights">
+            <div class="about-highlight">
+              <span class="icon"><i data-lucide="check" style="width:16px;height:16px;"></i></span>
+              Self-Drive Available
+            </div>
+            <div class="about-highlight">
+              <span class="icon"><i data-lucide="check" style="width:16px;height:16px;"></i></span>
+              Outstation Trips
+            </div>
+            <div class="about-highlight">
+              <span class="icon"><i data-lucide="check" style="width:16px;height:16px;"></i></span>
+              24/7 Availability
+            </div>
+            <div class="about-highlight">
+              <span class="icon"><i data-lucide="check" style="width:16px;height:16px;"></i></span>
+              No Hidden Charges
+            </div>
+            <div class="about-highlight">
+              <span class="icon"><i data-lucide="check" style="width:16px;height:16px;"></i></span>
+              Flexible Duration
+            </div>
+            <div class="about-highlight">
+              <span class="icon"><i data-lucide="check" style="width:16px;height:16px;"></i></span>
+              Clean & Sanitized
+            </div>
+          </div>
+          <a href="#booking" class="btn btn-primary">
+            <i data-lucide="calendar-check" style="width:18px;height:18px;"></i> Book Your Ride
+          </a>
+        </div>
+        <div class="about-visual reveal reveal-delay-2">
+          <div class="about-stats-grid">
+            <div class="about-stat-card">
+              <div class="stat-icon">🚗</div>
+              <div class="stat-value">7+</div>
+              <div class="stat-label">Cars in Fleet</div>
+            </div>
+            <div class="about-stat-card">
+              <div class="stat-icon">😊</div>
+              <div class="stat-value">500+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="about-stat-card">
+              <div class="stat-icon">⭐</div>
+              <div class="stat-value">4.8</div>
+              <div class="stat-label">Avg Rating</div>
+            </div>
+            <div class="about-stat-card">
+              <div class="stat-icon">📍</div>
+              <div class="stat-value">24/7</div>
+              <div class="stat-label">Available</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i data-lucide="star" style="width:14px;height:14px;"></i> Customer Reviews</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Real feedback from real customers who trust Rana Car Rental for their travel needs.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <span class="testimonial-quote">"</span>
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Booked a Swift for a family trip to the nearby hill station. Very smooth booking process and the car was spotlessly clean. Will definitely book again!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RK</div>
+            <div class="testimonial-info">
+              <h4>Rajesh Kumar</h4>
+              <p>Family Trip • Swift</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <span class="testimonial-quote">"</span>
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Very reasonable price for a full day rental. The Verna was in excellent condition. Rana ji was very helpful and professional. Highly recommended!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AS</div>
+            <div class="testimonial-info">
+              <h4>Amit Sharma</h4>
+              <p>Business Travel • Verna</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-3">
+          <span class="testimonial-quote">"</span>
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Took the Thar for a weekend road trip with friends. Amazing experience! The car was well-maintained and the process was super easy via WhatsApp.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PV</div>
+            <div class="testimonial-info">
+              <h4>Priya Verma</h4>
+              <p>Road Trip • Thar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BANNER ============ -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="reveal">Ready for Your Next Ride?</h2>
+      <p class="reveal reveal-delay-1">Book your car today and experience the best car rental service in Housefed.</p>
+      <div class="cta-banner-btns reveal reveal-delay-2">
+        <a href="#booking" class="btn btn-dark btn-lg">
+          <i data-lucide="calendar-check" style="width:18px;height:18px;"></i> Book Now
+        </a>
+        <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20car" target="_blank" class="btn btn-whatsapp btn-lg">
+          <i data-lucide="message-circle" style="width:18px;height:18px;"></i> WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING SECTION ============ -->
+  <section class="section booking-section" id="booking">
+    <div class="container">
+      <div class="booking-wrapper">
+        <div class="booking-info reveal">
+          <span class="section-badge"><i data-lucide="send" style="width:14px;height:14px;"></i> Book Now</span>
+          <h2>Reserve Your Car Today</h2>
+          <p>Fill in the form and we'll confirm your booking within minutes. You can also call or WhatsApp us directly for instant confirmation.</p>
+          <div class="booking-perks">
+            <div class="booking-perk">
+              <span class="perk-icon"><i data-lucide="zap" style="width:18px;height:18px;"></i></span>
+              Instant booking confirmation via WhatsApp
+            </div>
+            <div class="booking-perk">
+              <span class="perk-icon"><i data-lucide="shield" style="width:18px;height:18px;"></i></span>
+              No advance payment needed for locals
+            </div>
+            <div class="booking-perk">
+              <span class="perk-icon"><i data-lucide="repeat" style="width:18px;height:18px;"></i></span>
+              Free cancellation up to 24 hours before
+            </div>
+            <div class="booking-perk">
+              <span class="perk-icon"><i data-lucide="clock" style="width:18px;height:18px;"></i></span>
+              Flexible pick-up and drop-off timings
+            </div>
+          </div>
+          <div class="booking-note">
+            <span class="note-icon"><i data-lucide="phone-call" style="width:20px;height:20px;"></i></span>
+            <p><strong>Call or WhatsApp for instant booking confirmation.</strong> We respond within minutes during business hours.</p>
+          </div>
+        </div>
+        <div class="booking-form-wrapper reveal reveal-delay-2">
+          <h3>Inquiry / Booking Form</h3>
+          <p class="form-sub">We'll get back to you within minutes.</p>
+          <form id="bookingForm" class="form-grid" onsubmit="handleBookingSubmit(event)">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Your phone number" required />
+            </div>
+            <div class="form-group">
+              <label for="pickupDate">Pick-up Date</label>
+              <input type="date" id="pickupDate" name="pickupDate" required />
+            </div>
+            <div class="form-group">
+              <label for="dropoffDate">Drop-off Date</label>
+              <input type="date" id="dropoffDate" name="dropoffDate" required />
+            </div>
+            <div class="form-group full-width">
+              <label for="selectedCar">Select Car</label>
+              <select id="selectedCar" name="selectedCar" required>
+                <option value="">Choose a car...</option>
+                <option value="Swift">Swift — ₹2000 / 24 Hours</option>
+                <option value="Verna">Verna — ₹2000 / 24 Hours</option>
+                <option value="Baleno">Baleno — ₹2000 / 24 Hours</option>
+                <option value="Jeep">Jeep — ₹2000 / 24 Hours</option>
+                <option value="Scorpio N">Scorpio N — ₹2000 / 24 Hours</option>
+                <option value="Thar">Thar — ₹2000 / 24 Hours</option>
+                <option value="Scorpio Classic">Scorpio Classic — ₹2000 / 24 Hours</option>
+              </select>
+            </div>
+            <div class="form-group full-width">
+              <label for="message">Message (Optional)</label>
+              <textarea id="message" name="message" placeholder="Any special requests or questions..."></textarea>
+            </div>
+            <div class="form-group full-width">
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                  <i data-lucide="send" style="width:18px;height:18px;"></i> Send Inquiry
+                </button>
+                <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20car" target="_blank" class="btn btn-whatsapp">
+                  <i data-lucide="message-circle" style="width:18px;height:18px;"></i> WhatsApp
+                </a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Get in Touch</span>
+        <h2 class="section-title">Contact Rana Car Rental</h2>
+        <p class="section-subtitle">We're always ready to help. Reach out to us for bookings, queries, or anything else.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <h3>Quick Contact</h3>
+          <p class="contact-sub">Reach us through any of these channels</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-item-icon"><i data-lucide="building-2" style="width:20px;height:20px;"></i></span>
+              <div class="contact-item-text">
+                <h4>Business Name</h4>
+                <p>Rana Car Rental</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-icon"><i data-lucide="map-pin" style="width:20px;height:20px;"></i></span>
+              <div class="contact-item-text">
+                <h4>Location</h4>
+                <p>Housefed, India</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-icon"><i data-lucide="phone" style="width:20px;height:20px;"></i></span>
+              <div class="contact-item-text">
+                <h4>Phone</h4>
+                <p>+91 98765 43210</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-icon"><i data-lucide="clock" style="width:20px;height:20px;"></i></span>
+              <div class="contact-item-text">
+                <h4>Working Hours</h4>
+                <p>Available 24/7 for Bookings</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-btns">
+            <a href="tel:+919876543210" class="btn btn-primary">
+              <i data-lucide="phone" style="width:18px;height:18px;"></i> Call Now
+            </a>
+            <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20car" target="_blank" class="btn btn-whatsapp">
+              <i data-lucide="message-circle" style="width:18px;height:18px;"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="contact-map reveal reveal-delay-2">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.0!2d76.78!3d30.73!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDQzJzQ4LjAiTiA3NsKwNDYnNDguMCJF!5e0!3m2!1sen!2sin!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🚗 Rana Car Rental</h3>
+          <p>Your trusted car rental partner in Housefed. Providing reliable, affordable, and comfortable cars for local and outstation travel.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp"><i data-lucide="message-circle" style="width:18px;height:18px;"></i></a>
+            <a href="tel:+919876543210" aria-label="Phone"><i data-lucide="phone" style="width:18px;height:18px;"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width:18px;height:18px;"></i></a>
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width:18px;height:18px;"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#cars">Our Cars</a></li>
+            <li><a href="#why">Why Choose Us</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#booking">Book a Car</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Cars</h4>
+          <ul>
+            <li><a href="#cars">Swift</a></li>
+            <li><a href="#cars">Verna</a></li>
+            <li><a href="#cars">Baleno</a></li>
+            <li><a href="#cars">Jeep</a></li>
+            <li><a href="#cars">Scorpio N</a></li>
+            <li><a href="#cars">Thar</a></li>
+            <li><a href="#cars">Scorpio Classic</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <span class="fc-icon"><i data-lucide="map-pin" style="width:16px;height:16px;"></i></span>
+            <span>Housefed, India</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon"><i data-lucide="phone" style="width:16px;height:16px;"></i></span>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon"><i data-lucide="message-circle" style="width:16px;height:16px;"></i></span>
+            <span>WhatsApp Booking</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon"><i data-lucide="clock" style="width:16px;height:16px;"></i></span>
+            <span>Available 24/7</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Rana Car Rental, Housefed. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING BUTTONS ============ -->
+  <div class="floating-btns">
+    <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20car" target="_blank" class="floating-btn whatsapp-float" aria-label="WhatsApp">
+      <span class="floating-tooltip">Chat on WhatsApp</span>
+      <i data-lucide="message-circle" style="width:26px;height:26px;"></i>
+    </a>
+    <a href="tel:+919876543210" class="floating-btn call-float" aria-label="Call Now">
+      <span class="floating-tooltip">Call Now</span>
+      <i data-lucide="phone" style="width:24px;height:24px;"></i>
+    </a>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i data-lucide="chevron-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
